@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/space.gif" alt="Space background" width="100%" height="220" />
-</p>
-
 <h1 align="center">Oi , eu sou o Iury Lima</h1>
 <h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
 
